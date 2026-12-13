@@ -37,7 +37,7 @@ export const projects = [
         title: 'Vision-Based Gait Abnormality Detection',
         description: 'Extracts body landmarks using pose estimation and classifies walking patterns with machine learning.',
         stack: ['Python', 'MediaPipe', 'Scikit-learn'],
-        github: 'https://github.com/PNKrishnaReddy/Gait-Analysis',
+        github: 'https://github.com/PNKrishnaReddy/Gait-Abnormality-Detection',
         image: '/gait.svg'
     },
     {
